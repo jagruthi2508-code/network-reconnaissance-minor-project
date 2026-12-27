@@ -1,0 +1,26 @@
+Q1 - NETWORKING & LINUX FUNDAMENTALS
+Target machine: your own Kali Linux VM / instructor-provided lab
+Date:
+
+1) Identify IP address and interfaces
+   ip addr
+   ip -br addr
+
+2) Identify default gateway
+   ip route
+
+3) Test gateway connectivity (replace with the gateway shown by `ip route`)
+   ping -c 4 [GATEWAY_IP]
+
+4) Identify DNS configuration
+   resolvectl status
+   cat /etc/resolv.conf
+
+5) Record findings
+   Kali IP/interface:
+   Default gateway:
+   Ping result:
+   DNS server:
+   Short explanation:
+
+Paste actual command output below. Remove or redact personal/public IP information if your instructor does not require it.
